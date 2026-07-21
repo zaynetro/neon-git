@@ -1,0 +1,22 @@
+{
+  "name": "neon-git",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1071.0",
+    "@neondatabase/serverless": "^0.10.4",
+    "hono": "^4.6.0",
+    "isomorphic-git": "^1.27.0",
+    "jose": "^6.2.3",
+    "memfs": "^4.15.0"
+  },
+  "devDependencies": {
+    "@neondatabase/config": "^0.8.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.6.0"
+  }
+}

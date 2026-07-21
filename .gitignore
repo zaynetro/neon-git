@@ -1,0 +1,5 @@
+.neon
+.neon.*
+node_modules/
+.env
+.env.*
